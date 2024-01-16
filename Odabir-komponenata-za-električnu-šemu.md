@@ -7,7 +7,7 @@ Komponenta koja služi za WiFi komunikaciju je ESP8266 WiFi modul. Ovaj modul se
 
 ![slika2](https://www.robotbanao.com/cdn/shop/products/esp-01-esp8266-arduino-compatible-serial-esp01-wifi-wireless-transceiver-module-32482970173676.jpg?v=1634990558)
 
-Da bismo omogućili programiranje mikrokontrolera ujedno sa njegovim radom i resetovanjem, MCLR pin mikrokontrolera povezujemo sa različitim kolima pomoću komponente prekidača sa dva stanja (_single pole double throw_). Datasheet ovog prekidača dat je na sledećem [linku ](https://eu.mouser.com/datasheet/2/670/slw_1276864_4a_d-3240930.pdf).
+Da bismo omogućili programiranje mikrokontrolera ujedno sa njegovim radom i resetovanjem, MCLR pin mikrokontrolera povezujemo sa različitim kolima pomoću komponente prekidača sa dva stanja (_single pole double throw_). Datasheet ovog prekidača dat je na sledećem [linku](https://eu.mouser.com/datasheet/2/670/slw_1276864_4a_d-3240930.pdf).
 
 ![slika3](https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/5485/MFG_SLW-111629-7A-D.jpg)
 
