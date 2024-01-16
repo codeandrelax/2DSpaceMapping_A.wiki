@@ -9,7 +9,7 @@ Komponenta koja služi za WiFi komunikaciju je ESP8266 WiFi modul. Ovaj modul se
 
 Da bismo omogućili programiranje mikrokontrolera ujedno sa njegovim radom i resetovanjem, MCLR pin mikrokontrolera povezujemo sa različitim kolima pomoću komponente prekidača sa dva stanja (_single pole double throw_). Datasheet ovog prekidača dat je na sledećem [linku ](https://eu.mouser.com/datasheet/2/670/slw_1276864_4a_d-3240930.pdf).
 
-![slika3](https://www.mouser.com/images/cuiinc/lrg/SLW-1276864-4A-D_SPL.jpg)
+![slika3](https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/5484/MFG_SLW-1276864-4A-D.jpg)
 
 Da bismo resetovali uredjaj koristimo jumper.()
 Za potrebe projektovanja električne šeme koristili smo  3 kondenzatora od 100 nF i 1 kondenzator od 10 uF, kao i 3 otpornika od 10 kOhma, 2 otpornika od 4,7 kOhma i 1 otpornik od 330 Ohma.
