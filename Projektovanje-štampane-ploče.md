@@ -1,4 +1,3 @@
-<p align="justify">
 Tema projektnog zadatka je projektovanje autonomnog vozila, a prvi korak u izradi jeste projektovanje štampane ploče.
 Štampanu ploču smo realizovali u programskom alatu KiCad.
 Za izradu smo koristili mikrokontroler PIC24FJ64GA002 čiji datasheet se nalazi na sljedećem [linku](https://www.google.com/aclk?sa=l&ai=DChcSEwjJ0rLBx-GDAxXfN9QBHQVQCA8YABAAGgJvYQ&ase=2&gclid=CjwKCAiA75itBhA6EiwAkho9ey0H5o7jWS6IP2-PbG3rBCxK1t1a2GHUjS_7Zb4GPZhemWuP1AG9cBoCtU0QAvD_BwE&ei=ekemZe_0EuuW9u8PxOaxqA8&sig=AOD64_1i-6gm9JBEB6JgMeamjpw_bkZMBA&q&sqi=2&nis=4&adurl&ved=2ahUKEwjvmajBx-GDAxVri_0HHURzDPUQ0Qx6BAgJEAE).
@@ -24,4 +23,3 @@ U svrhu kreiranja pristupnog porta za povezivanje sa postojećom pločom koristi
 Da bismo omogućili WiFi, koristili smo modul ESP8266 koji komunicira preko UART interfejsa.
 Iz tog razloga, RX liniju navedenog modula povezujemo sa predefinisanim pinom RB13, a TX povezujemo sa pinom RB12.
 Modul ESP8266 dovodimo na napajanje i masu, dok pinove RST i EN spajamo na visok logički nivo (3.3 V).
-</p>
