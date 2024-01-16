@@ -13,3 +13,7 @@ Da bismo omogućili programiranje mikrokontrolera ujedno sa njegovim radom i res
 
 Da bismo resetovali uredjaj koristimo jumper.()
 Za potrebe projektovanja električne šeme koristili smo  3 kondenzatora od 100 nF i 1 kondenzator od 10 uF, kao i 3 otpornika od 10 kOhma, 2 otpornika od 4,7 kOhma i 1 otpornik od 330 Ohma.
+
+![slika4](https://mifraelectronics.com/wp-content/uploads/2022/09/100nF-Ceramic-Capacitor.jpg)
+
+
