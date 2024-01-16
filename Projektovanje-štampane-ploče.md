@@ -1,6 +1,6 @@
 Tema projektnog zadatka je projektovanje autonomnog vozila, a prvi korak u izradi jeste projektovanje štampane ploče.
 Štampanu ploču smo realizovali u programskom alatu KiCad.
-Za izradu smo koristili mikrokontroler PIC24FJ64GA002 čiji datasheet se nalazi na sljedećem linku.[link](https://www.google.com/aclk?sa=l&ai=DChcSEwjJ0rLBx-GDAxXfN9QBHQVQCA8YABAAGgJvYQ&ase=2&gclid=CjwKCAiA75itBhA6EiwAkho9ey0H5o7jWS6IP2-PbG3rBCxK1t1a2GHUjS_7Zb4GPZhemWuP1AG9cBoCtU0QAvD_BwE&ei=ekemZe_0EuuW9u8PxOaxqA8&sig=AOD64_1i-6gm9JBEB6JgMeamjpw_bkZMBA&q&sqi=2&nis=4&adurl&ved=2ahUKEwjvmajBx-GDAxVri_0HHURzDPUQ0Qx6BAgJEAE)
+Za izradu smo koristili mikrokontroler PIC24FJ64GA002 čiji datasheet se nalazi na sljedećem [linku](https://www.google.com/aclk?sa=l&ai=DChcSEwjJ0rLBx-GDAxXfN9QBHQVQCA8YABAAGgJvYQ&ase=2&gclid=CjwKCAiA75itBhA6EiwAkho9ey0H5o7jWS6IP2-PbG3rBCxK1t1a2GHUjS_7Zb4GPZhemWuP1AG9cBoCtU0QAvD_BwE&ei=ekemZe_0EuuW9u8PxOaxqA8&sig=AOD64_1i-6gm9JBEB6JgMeamjpw_bkZMBA&q&sqi=2&nis=4&adurl&ved=2ahUKEwjvmajBx-GDAxVri_0HHURzDPUQ0Qx6BAgJEAE)
 Mikrokontroler se sastoji od 28 pinova od kojih je par ostalo neiskorišteno, kao na primjer pinovi za oscilator, jer nam je bila dovoljna realizacija sa internim oscilatorom koji osciluje na 8 MHz.
 Pinovi 28 i 13, koji nose naziv VDD , predstavljaju pinove za napajanje koje smo povezali preko sprežnih kondenzatora kapacitivnosti 100 nF.
 Pin broj 20 pod nazivom VCAP/VDDCORE vezujemo za masu preko kondenzatora, ako je regulator omogućen (DISVREG spojen na masu).
