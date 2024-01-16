@@ -4,4 +4,4 @@ Datasheet mikrokontrolera se nalazi na sljedećem [linku](https://pdf1.alldatash
 ![slika1](https://assets.rs-online.com/f_auto,q_auto/70046339.jpg)
 
 Komponenta koja služi za WiFi komunikaciju je ESP8266 WiFi modul. Ovaj modul se sastoji od WiFi antene, RF filtara i pojačavača koji omogućavaju bežičnu komunikaciju 802.11 b/g/n protokolom. Komunikacija sa modulom sa strane mikrokontrolera obavlja se pomoću UART protokola. Pored pinova za RX i TX za UART komunikaciju ESP8266 modul sadrži pinove i za napajanje, masu, chip enable i reset. Postoje još i GPIO pinovi koji u ovom trenutku nisu od interesa. Datasheet ove komponente koji opisuje sve pinove i načine povezivanja i komunikacije dat je na sledećem [linku](https://www.microchip.ua/wireless/esp01.pdf).
-![https://www.techtonics.in/image/cache/catalog/images022023/tech1140-6-1100x1100.webp](slika2)
+![https://www.robotbanao.com/cdn/shop/products/esp-01-esp8266-arduino-compatible-serial-esp01-wifi-wireless-transceiver-module-32482970173676.jpg?v=1634990558](slika2)
