@@ -16,4 +16,4 @@ Za potrebe projektovanja električne šeme koristili smo  3 kondenzatora od 100 
 
 ![slika4](https://mifraelectronics.com/wp-content/uploads/2022/09/100nF-Ceramic-Capacitor.jpg)
 
-
+![slika5](https://i.ebayimg.com/images/g/X18AAOSwsLBa8ncl/s-l1600.jpg)
