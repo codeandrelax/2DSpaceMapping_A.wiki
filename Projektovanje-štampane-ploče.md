@@ -1,0 +1,20 @@
+Tema projektnog zadatka je projektovanje autonomnog vozila, a prvi korak u izradi jeste projektovanje štampane ploče.
+Štampanu ploču smo realizovali u programskom alatu KiCad.
+Za izradu smo koristili mikrokontroler PIC24FJ64GA002 čiji datasheet se nalazi na sljedećem linku.
+Mikrokontroler se sastoji od 28 pinova od kojih je par ostalo neiskorišteno, kao na primjer pinovi za oscilator, jer nam je bila dovoljna realizacija sa internim oscilatorom koji osciluje na 8 MHz.
+Pinovi 28 i 13, koji nose naziv VDD , predstavljaju pinove za napajanje koje smo povezali preko sprežnih kondenzatora kapacitivnosti 100 nF.
+Pin broj 20 pod nazivom VCAP/VDDCORE vezujemo za masu preko kondenzatora, ako je regulator omogućen (DISVREG spojen na masu).
+MCLR, pin broj 1, predstavlja pin za resetovanje uredjaja.
+S obzirom na to da je našu projektovanu pločicu potrebno naknadno testirati i programirati, MCLR pin spajamo na 3.3 V preko otpornika od 330 Ohma i 10 kOhma i na masu preko kondenzatora i jumpera kako bi odvojili kondenzatora od pina za reset tokom programiranja i debagovanja.
+Za komunikaciju mikrokontrolera sa ostalim periferijama koristićemo I2C, SPI i UART interfejse.
+I2C pinovi su definisani kao SCL i SDA pinovi pod rednim brojem 17 i 18.
+Linije komunikacije SDA i SCL smo spojili preko pullup otpornika na napajanje.
+Za UART interfejs smo koristili predefinisane pinove RB10 i RB5, a na samoj ploči smo izveli konektore za TX i RX liniju.
+Pinovi 4,5,6 i 7 su predefinisani i koristimo ih za SPI komunikaciju sa periferijama i njihova uloga je:
+- SS (Slave select)
+- CLK 
+- SDI (Serial data input)
+- SDO (Serial data output)
+Da bismo omogućili WiFi, koristili smo modul ESP8266 koji komunicira preko UART interfejsa.
+Iz tog razloga, RX liniju navedenog modula povezujemo sa predefinisanim pinom RP13, a TX povezujemo sa pinom RP12.
+Modul ESP8266 dovodimo na napajanje i masu, dok pinove RST i EN spajamo na visok logički nivo (3.3 V).
