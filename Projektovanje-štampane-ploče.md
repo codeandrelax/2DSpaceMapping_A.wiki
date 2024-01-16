@@ -18,6 +18,7 @@ Pinovi RB15, RB7, RB3 i RB2 su predefinisani i koristimo ih za SPI komunikaciju 
 - CLK 
 - SDI (Serial data input)
 - SDO (Serial data output)
+
 U svrhu kreiranja pristupnog porta za povezivanje sa postojećom pločom koristili smo predefinisane pinove RB5 i RB6 koji zapravo predstavljaju linije potrebne za I2C komunikaciju.
 Da bismo omogućili WiFi, koristili smo modul ESP8266 koji komunicira preko UART interfejsa.
 Iz tog razloga, RX liniju navedenog modula povezujemo sa predefinisanim pinom RB13, a TX povezujemo sa pinom RB12.
