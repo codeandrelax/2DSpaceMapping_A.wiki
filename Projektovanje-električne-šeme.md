@@ -4,10 +4,13 @@ Za izradu smo koristili mikrokontroler PIC24FJ64GA002 čiji datasheet se nalazi 
 Mikrokontroler se sastoji od 28 pinova od kojih je par ostalo neiskorišteno, kao na primjer pinovi za oscilator, jer nam je bila dovoljna realizacija sa internim oscilatorom koji osciluje na 8 MHz.
 Pinovi 28 i 13, koji nose naziv VDD , predstavljaju pinove za napajanje koje smo povezali preko sprežnih kondenzatora kapacitivnosti 100 nF.
 Pin broj 20 pod nazivom VCAP/VDDCORE vezujemo za masu preko kondenzatora, ako je regulator omogućen (DISVREG spojen na masu).
+![image](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/2332457a-6f09-4a2b-bcdc-f8b36a5d1958)
+
 MCLR, pin broj 1, predstavlja pin za resetovanje uredjaja.
 S obzirom na to da je našu projektovanu pločicu potrebno naknadno testirati i programirati, MCLR pin spajamo na prekidač sa dva stanja.
 U prvom stanju povezujemo MCLR pin na 3.3 V preko otpornika od 330 Ohma i 10 kOhma i na masu preko kondenzatora i jumpera kako bi odvojili kondenzatora od pina u slučaju potrebe za resetovanjem.
 U drugom slučaju, MCLR pin spajamo na odgovarajući konektor koji služi za programiranje.
+
 Pinovi RB0 i RB1  su predefinisani za programiranje štampane ploče.
 Za komunikaciju mikrokontrolera sa ostalim periferijama koristićemo I2C, SPI i UART interfejse.
 I2C pinovi su definisani kao SCL i SDA pinovi pod rednim brojem 17 i 18.
