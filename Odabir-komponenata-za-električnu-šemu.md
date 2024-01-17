@@ -23,3 +23,4 @@ Korištenje integrisanog kola iz familije LMxxx je neizbježno, jer za minimalnu
 Naime, LM317 predstavlja podesivi terminalni stabilizator uz mogućnost promjene izlaznog napona, što dalje znači da se njegovo korištenje može propagirati i u ostatku električne šeme uz male korekcije, sok se zadržava ista efikasnost.
 Troterminalni stabilizator, u čiju grupu spada i onaj koji mi koristimo, imaju veoma male gubitke, te imaju veoma malu razliku izemdju ulaznog i izlaznog napopna.
 Detaljniji opis i funkcionalnost date komponente opisana je u njenom [datasheet-u](https://www.ti.com/lit/ds/symlink/lm317a.pdf?ts=1705479286012&ref_url=https%253A%252F%252Fwww.mouser.it%252F).
+![image](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/debfb308-fd72-48bc-be3c-96c31a744877)
