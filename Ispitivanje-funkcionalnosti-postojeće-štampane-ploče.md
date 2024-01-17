@@ -11,4 +11,4 @@ Motori se povezuju na priključke označene sa MOT_R i MOT_L.
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/6c48eeee-2de6-4812-89e0-a4270f095e95)
 
-Detaljnije informacije o samoj ploči i njenim funkcionalnostima možemo naći na sljedećem [linku].(https://github.com/codeandrelax/2DSpaceMapping_A/wiki/Ispitivanje-funkcionalnosti-postoje%C4%87e-%C5%A1tampane-plo%C4%8De/_edit)
+Detaljnije informacije o samoj ploči i njenim funkcionalnostima možemo naći na sljedećem [linku](https://joy-it.net/files/files/Produkte/MB-Joy-car/MB-Joy-Car-Manual.pdf).
