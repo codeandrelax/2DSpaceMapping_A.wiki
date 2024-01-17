@@ -4,6 +4,7 @@ Za izradu smo koristili mikrokontroler PIC24FJ64GA002 čiji datasheet se nalazi 
 Mikrokontroler se sastoji od 28 pinova od kojih je par ostalo neiskorišteno, kao na primjer pinovi za oscilator, jer nam je bila dovoljna realizacija sa internim oscilatorom koji osciluje na 8 MHz.
 Pinovi 28 i 13, koji nose naziv VDD , predstavljaju pinove za napajanje koje smo povezali preko sprežnih kondenzatora kapacitivnosti 100 nF.
 Pin broj 20 pod nazivom VCAP/VDDCORE vezujemo za masu preko kondenzatora, ako je regulator omogućen (DISVREG spojen na masu).
+
 ![image](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/2332457a-6f09-4a2b-bcdc-f8b36a5d1958)
 
 MCLR, pin broj 1, predstavlja pin za resetovanje uredjaja.
