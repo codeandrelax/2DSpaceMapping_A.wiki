@@ -17,3 +17,9 @@ Za potrebe projektovanja električne šeme koristili smo  3 kondenzatora od 100 
 ![slika4](https://mifraelectronics.com/wp-content/uploads/2022/09/100nF-Ceramic-Capacitor.jpg)
 
 ![slika5](https://i.ebayimg.com/images/g/X18AAOSwsLBa8ncl/s-l1600.jpg)
+
+Da bismo obezbjedili baterijsko napajanje mikrokontrolera koristili smo DC-DC konvertor kojeg smo projektovali pomoću LM317AT integrisanog kola.
+Korištenje integrisanog kola iz familije LMxxx je neizbježno, jer za minimalnu cijenu dobijamo jako veliku efikasnost u radu i to predstavlja jedan od osnovnih razloga zašto smo se odlučili za ovo električno kolo.
+Naime, LM317 predstavlja podesivi terminalni stabilizator uz mogućnost promjene izlaznog napona, što dalje znači da se njegovo korištenje može propagirati i u ostatku električne šeme uz male korekcije, sok se zadržava ista efikasnost.
+Troterminalni stabilizator, u čiju grupu spada i onaj koji mi koristimo, imaju veoma male gubitke, te imaju veoma malu razliku izemdju ulaznog i izlaznog napopna.
+Detaljniji opis i funkcionalnost date komponente opisana je u njenom [datasheet-u](https://www.ti.com/lit/ds/symlink/lm317a.pdf?ts=1705479286012&ref_url=https%253A%252F%252Fwww.mouser.it%252F).
