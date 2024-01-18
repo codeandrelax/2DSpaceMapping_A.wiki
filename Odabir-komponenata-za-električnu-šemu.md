@@ -3,7 +3,8 @@ Kao osnovnu komponentu koristili smo mikrokontroler PIC24FJ64GA002 iz familije m
 
 ![slika1](https://assets.rs-online.com/f_auto,q_auto/70046339.jpg)
 
-Komponenta koja služi za WiFi komunikaciju je ESP8266 WiFi modul. Ovaj modul se sastoji od WiFi antene, RF filtara i pojačavača koji omogućavaju bežičnu komunikaciju 802.11 b/g/n protokolom. Komunikacija sa modulom sa strane mikrokontrolera obavlja se pomoću UART protokola. Pored pinova za RX i TX za UART komunikaciju ESP8266 modul sadrži pinove i za napajanje, masu, chip enable i reset. Postoje još i GPIO pinovi koji u ovom trenutku nisu od interesa. Datasheet ove komponente koji opisuje sve pinove i načine povezivanja i komunikacije dat je na sledećem [linku](https://www.microchip.ua/wireless/esp01.pdf).
+## WiFi modul
+Komponenta koja služi za WiFi komunikaciju je ESP8266 WiFi modul. Ovaj modul se sastoji od WiFi antene, RF filtara i pojačavača koji omogućavaju bežičnu komunikaciju 802.11 b/g/n protokolom. Komunikacija sa modulom sa strane mikrokontrolera obavlja se pomoću UART protokola. Pored pinova za RX i TX za UART komunikaciju ESP8266 modul sadrži pinove i za napajanje, masu, chip enable i reset. Preporučeni napon napajanja za ovaj modul je 3.3V. Resetovanje se vrši dovođenjem niskog naponskog nivoa na reset pin, a omogućenje dovođenjem visokog naponskon nivoa na chip enable pin. Postoje još i dodatna dva GPIO pina koji u našoj primjeni nisu od interesa. Datasheet ove komponente koji opisuje sve pinove, načine povezivanja i komunikaciju dat je na sledećem [linku](https://www.microchip.ua/wireless/esp01.pdf).
 
 ![slika2](https://www.robotbanao.com/cdn/shop/products/esp-01-esp8266-arduino-compatible-serial-esp01-wifi-wireless-transceiver-module-32482970173676.jpg?v=1634990558)
 
