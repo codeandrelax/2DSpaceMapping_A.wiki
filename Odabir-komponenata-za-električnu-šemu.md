@@ -13,7 +13,7 @@ Da bismo obezbjedili baterijsko napajanje mikrokontrolera koristili smo DC/DC ko
 Naime, LM317 predstavlja podesivi terminalni stabilizator uz mogućnost promjene izlaznog napona, što dalje znači da se njegovo korištenje može propagirati i u ostatku električne šeme uz male korekcije, dok se zadržava ista efikasnost.
 Troterminalni stabilizator, u čiju grupu spada i onaj koji mi koristimo, imaju veoma male gubitke, te imaju veoma malu razliku izemdju ulaznog i izlaznog napona. Detaljniji opis i funkcionalnost date komponente opisana je u njenom [datasheet-u](https://www.ti.com/lit/ds/symlink/lm317a.pdf?ts=1705479286012&ref_url=https%253A%252F%252Fwww.mouser.it%252F).
 
-![image](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/debfb308-fd72-48bc-be3c-96c31a744877)
+![lm317at](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/9464a3d8-4f81-45e3-a880-00834a1d02fd)
 
 ## Ostale komponente
 Da bismo omogućili programiranje mikrokontrolera ujedno sa njegovim radom i resetovanjem, MCLR pin mikrokontrolera povezujemo sa različitim kolima pomoću komponente prekidača sa dva stanja (_single pole double throw_). Datasheet ovog prekidača dat je na sledećem [linku](https://eu.mouser.com/datasheet/2/670/slw_1276864_4a_d-3240930.pdf).
