@@ -15,11 +15,11 @@ Troterminalni stabilizator, u čiju grupu spada i onaj koji mi koristimo, imaju 
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/debfb308-fd72-48bc-be3c-96c31a744877)
 
+## Ostale komponente
 Da bismo omogućili programiranje mikrokontrolera ujedno sa njegovim radom i resetovanjem, MCLR pin mikrokontrolera povezujemo sa različitim kolima pomoću komponente prekidača sa dva stanja (_single pole double throw_). Datasheet ovog prekidača dat je na sledećem [linku](https://eu.mouser.com/datasheet/2/670/slw_1276864_4a_d-3240930.pdf).
 
 ![slika](https://www.cuidevices.com/products/image/getproductimage/694777?typecode=m)
 
-## Ostale komponente
 Da bismo resetovali uredjaj tokom rada koristimo jumper koji će kratko spojiti MCRL pin mikrokontrolera na masu. Za potrebe projektovanja električne šeme koristili smo tri kondenzatora od 100 nF i jedan kondenzator od 10 uF, kao i tri otpornika od 10 kOhma, dva otpornika od 4,7 kOhma i jedan otpornik od 330 Ohma.
 
 ![kondenzatori](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/93063c57-9094-4eca-903e-e5635a26f350)
