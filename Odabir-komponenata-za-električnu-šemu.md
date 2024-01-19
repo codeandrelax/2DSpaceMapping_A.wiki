@@ -8,20 +8,18 @@ Komponenta koja služi za WiFi komunikaciju je ESP8266 WiFi modul. Ovaj modul se
 
 ![slika2](https://www.robotbanao.com/cdn/shop/products/esp-01-esp8266-arduino-compatible-serial-esp01-wifi-wireless-transceiver-module-32482970173676.jpg?v=1634990558)
 
+## DC/DC konvertor
+Da bismo obezbjedili baterijsko napajanje mikrokontrolera koristili smo DC/DC konvertor kojeg smo projektovali pomoću LM317AT integrisanog kola.
+Naime, LM317 predstavlja podesivi terminalni stabilizator uz mogućnost promjene izlaznog napona, što dalje znači da se njegovo korištenje može propagirati i u ostatku električne šeme uz male korekcije, dok se zadržava ista efikasnost.
+Troterminalni stabilizator, u čiju grupu spada i onaj koji mi koristimo, imaju veoma male gubitke, te imaju veoma malu razliku izemdju ulaznog i izlaznog napona. Detaljniji opis i funkcionalnost date komponente opisana je u njenom [datasheet-u](https://www.ti.com/lit/ds/symlink/lm317a.pdf?ts=1705479286012&ref_url=https%253A%252F%252Fwww.mouser.it%252F).
+
+![image](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/debfb308-fd72-48bc-be3c-96c31a744877)
+
 Da bismo omogućili programiranje mikrokontrolera ujedno sa njegovim radom i resetovanjem, MCLR pin mikrokontrolera povezujemo sa različitim kolima pomoću komponente prekidača sa dva stanja (_single pole double throw_). Datasheet ovog prekidača dat je na sledećem [linku](https://eu.mouser.com/datasheet/2/670/slw_1276864_4a_d-3240930.pdf).
 
 ![slika](https://www.cuidevices.com/products/image/getproductimage/694777?typecode=m)
 
-Da bismo resetovali uredjaj koristimo jumper.()
-Za potrebe projektovanja električne šeme koristili smo  3 kondenzatora od 100 nF i 1 kondenzator od 10 uF, kao i 3 otpornika od 10 kOhma, 2 otpornika od 4,7 kOhma i 1 otpornik od 330 Ohma.
+## Ostale komponente
+Da bismo resetovali uredjaj tokom rada koristimo jumper koji će kratko spojiti MCRL pin mikrokontrolera na masu. Za potrebe projektovanja električne šeme koristili smo tri kondenzatora od 100 nF i jedan kondenzator od 10 uF, kao i tri otpornika od 10 kOhma, dva otpornika od 4,7 kOhma i jedan otpornik od 330 Ohma.
 
-![slika4](https://mifraelectronics.com/wp-content/uploads/2022/09/100nF-Ceramic-Capacitor.jpg)
-
-![slika5](https://i.ebayimg.com/images/g/X18AAOSwsLBa8ncl/s-l1600.jpg)
-
-Da bismo obezbjedili baterijsko napajanje mikrokontrolera koristili smo DC-DC konvertor kojeg smo projektovali pomoću LM317AT integrisanog kola.
-Korištenje integrisanog kola iz familije LMxxx je neizbježno, jer za minimalnu cijenu dobijamo jako veliku efikasnost u radu i to predstavlja jedan od osnovnih razloga zašto smo se odlučili za ovo električno kolo.
-Naime, LM317 predstavlja podesivi terminalni stabilizator uz mogućnost promjene izlaznog napona, što dalje znači da se njegovo korištenje može propagirati i u ostatku električne šeme uz male korekcije, sok se zadržava ista efikasnost.
-Troterminalni stabilizator, u čiju grupu spada i onaj koji mi koristimo, imaju veoma male gubitke, te imaju veoma malu razliku izemdju ulaznog i izlaznog napopna.
-Detaljniji opis i funkcionalnost date komponente opisana je u njenom [datasheet-u](https://www.ti.com/lit/ds/symlink/lm317a.pdf?ts=1705479286012&ref_url=https%253A%252F%252Fwww.mouser.it%252F).
-![image](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/debfb308-fd72-48bc-be3c-96c31a744877)
+![kondenzatori](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/93063c57-9094-4eca-903e-e5635a26f350)
