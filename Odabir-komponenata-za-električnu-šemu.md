@@ -8,11 +8,6 @@ Komponenta koja služi za WiFi komunikaciju je ESP8266 WiFi modul. Ovaj modul se
 
 ![slika2](https://www.robotbanao.com/cdn/shop/products/esp-01-esp8266-arduino-compatible-serial-esp01-wifi-wireless-transceiver-module-32482970173676.jpg?v=1634990558)
 
-## DC/DC konvertor
-Da bismo obezbjedili baterijsko napajanje mikrokontrolera moramo napon sa baterija konvertovati na naponski nivo pogodan za rad mikrokontrolera od 3.3V. U tu svrhu koristili smo DC/DC konvertor kojeg smo projektovali pomoću LM317AT integrisanog kola. Naime, LM317 predstavlja podesivi terminalni stabilizator uz mogućnost promjene izlaznog napona, što dalje znači da se njegovo korištenje može propagirati i u ostatku električne šeme uz male korekcije, dok se zadržava ista efikasnost. Troterminalni stabilizatori, u čiju grupu spada i onaj koji mi koristimo, imaju veoma male gubitke, te imaju veoma malu razliku izmedju ulaznog i izlaznog napona. Detaljniji opis i funkcionalnost date komponente opisana je u njenom [datasheet-u](https://www.ti.com/lit/ds/symlink/lm317a.pdf?ts=1705479286012&ref_url=https%253A%252F%252Fwww.mouser.it%252F).
-
-![lm317at](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/9464a3d8-4f81-45e3-a880-00834a1d02fd)
-
 ## Ostale komponente
 Da bismo omogućili programiranje mikrokontrolera ujedno sa njegovim radom i resetovanjem, MCLR pin mikrokontrolera povezujemo sa različitim kolima pomoću komponente prekidača sa dva stanja (_single pole double throw_). Datasheet ovog prekidača dat je na sledećem [linku](https://eu.mouser.com/datasheet/2/670/slw_1276864_4a_d-3240930.pdf).
 
