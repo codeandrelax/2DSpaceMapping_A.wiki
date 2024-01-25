@@ -23,6 +23,8 @@ Kao što je opisano u dijelu dokumentacije o izboru komponenti, korištena kompo
 
 ![wifi](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/dc0bfa11-a960-4eb9-bad0-339e1183a32e)
 
+## Spajanje ivičnog konektora
+
 Za komunikaciju mikrokontrolera sa ostalim periferijama koristićemo I2C, SPI i UART interfejse.
 I2C pinovi su definisani kao SCL i SDA pinovi pod rednim brojem 17 i 18.
 Linije komunikacije SDA i SCL smo spojili preko pullup otpornika na napajanje.
