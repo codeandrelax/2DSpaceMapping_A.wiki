@@ -1,4 +1,8 @@
-Tema projektnog zadatka je projektovanje autonomnog vozila, a prvi korak u izradi jeste izrada električne šeme i projektovanje štampane ploče. Električnu šemu i štampanu ploču smo realizovali u programskom alatu KiCad.
+Tema projektnog zadatka je projektovanje autonomnog vozila, a prvi korak u izradi jeste izrada električne šeme i projektovanje štampane ploče. Električnu šemu i štampanu ploču smo realizovali u programskom alatu KiCad. Kompletna šema data je na sljedećoj slici, a njeni dijelovi će biti zasebno pojašnjeni u nastavku.
+
+<p align="center">
+![sema](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/62f77c9d-8831-4758-a744-c5cfdbbda6b3)
+</p>
 
 ## Mikrokontroler
 Kao glavnu komponentu naše upravljačke ploče smo koristili mikrokontroler PIC24FJ64GA002 čiji datasheet se nalazi na sljedećem [linku](https://www.google.com/aclk?sa=l&ai=DChcSEwjJ0rLBx-GDAxXfN9QBHQVQCA8YABAAGgJvYQ&ase=2&gclid=CjwKCAiA75itBhA6EiwAkho9ey0H5o7jWS6IP2-PbG3rBCxK1t1a2GHUjS_7Zb4GPZhemWuP1AG9cBoCtU0QAvD_BwE&ei=ekemZe_0EuuW9u8PxOaxqA8&sig=AOD64_1i-6gm9JBEB6JgMeamjpw_bkZMBA&q&sqi=2&nis=4&adurl&ved=2ahUKEwjvmajBx-GDAxVri_0HHURzDPUQ0Qx6BAgJEAE). Mikrokontroler se sastoji od 28 pinova od kojih je par ostalo neiskorišteno, kao na primjer pinovi za oscilator, jer nam je bila dovoljna realizacija sa internim oscilatorom koji osciluje na 8 MHz. Prvi korak u realizaciji električne šeme nakon dodavanja mikrokontrolera jeste povezivanje pinova za napajanje u skladu sa preporukama proizvođača. Pinovi 28 i 13, koji nose naziv VDD , predstavljaju pinove za napajanje između kojih smo povezali kondenzatore za razdvajanje sa masom, kapacitivnosti 100 nF. Pin broj 20 pod nazivom VCAP/VDDCORE vezujemo za masu preko kondenzatora od 10 uF, a pin 19 (DISVREG) vežemo na masu čime omogućujemo interne regulatore.
