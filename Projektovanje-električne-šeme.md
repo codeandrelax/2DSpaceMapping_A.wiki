@@ -5,11 +5,16 @@ Kao glavnu komponentu naše upravljačke ploče smo koristili mikrokontroler PIC
 
 ![napajanje](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/73648570-1801-4933-8b32-a13b195227d5)
 
+## Resetovanje i programiranje
+
 MCLR, pin broj 1, predstavlja pin za resetovanje uredjaja. S obzirom na to da je našu projektovanu pločicu potrebno naknadno testirati i programirati, MCLR pin spajamo na prekidač sa dva stanja. U prvom stanju povezujemo MCLR pin na 3.3 V preko otpornika od 330 Ohma i 10 kOhma što predstavlja nominalan režim rada mikrokontrolera, a sa druge strane preko kondenzatora i tastera na masu kako bi pritiskom tastera kratko spojili MCRL pin na masu u slučaju potrebe za resetovanjem. U drugom slučaju, MCLR pin spajamo na odgovarajući konektor koji služi za programiranje pomoću PICkit 3 programatora. Odabrani parametri otpornika i kondenzatora koji su korišteni takođe prate preporuke proizvođača. Ove preporuke prikazaćemo na sljedećoj slici.
 
 ![preporuka](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/08312611-eef0-4295-be2b-5bf9b7f8c9e3)
 
-Pinovi RB0 i RB1  su predefinisani za programiranje štampane ploče.
+Da bismo programirali mikrokontroler pomoću PICkit 3 programatora moramo obezbjediti konektor sa 5 pinova koji povezuje programator sa mikrokontrolerom. Prvi i peti pin konektora vežemo na napajanje i masu respektivno. Drugi pin se preko prekidača sa dva stanja veže za MCLR pin mikrokontrolera tako da se, kada je prekidač u drugom stanju, omogući programatoru da kontroliše naponske nivoe na ovom pinu. Ono što je najbitnije jesu treći i četvrti pinovi konektora koji su spojeni sa pinom 4 i 5 mikrokontrolera (RB0 i RB1). Pin RB0 ima ulogu PGD pina koji služi kao linija za prenos podataka preko ICSP protokola kojim se vrši programiranje, a pin RB1 ima ulogu PGC pina koji služi kao linija zajedničkog takta između programatora i mikrokontrolera. Na sljedećoj slici prikazan je kompletan dio šeme koji obuhvata spajanje MCLR pina i sklopa za programiranje.
+
+![prog](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/fdf0d916-b647-40a2-a968-57548c6d8ea7)
+
 Za komunikaciju mikrokontrolera sa ostalim periferijama koristićemo I2C, SPI i UART interfejse.
 I2C pinovi su definisani kao SCL i SDA pinovi pod rednim brojem 17 i 18.
 Linije komunikacije SDA i SCL smo spojili preko pullup otpornika na napajanje.
