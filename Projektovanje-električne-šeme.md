@@ -1,9 +1,9 @@
 Tema projektnog zadatka je projektovanje autonomnog vozila, a prvi korak u izradi jeste izrada električne šeme i projektovanje štampane ploče. Električnu šemu i štampanu ploču smo realizovali u programskom alatu KiCad. Kompletna šema data je na sljedećoj slici, a njeni dijelovi će biti zasebno pojašnjeni u nastavku.
 
-![sema](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/62f77c9d-8831-4758-a744-c5cfdbbda6b3)
+![sema](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/e15272f5-4569-447d-a5be-dd23a610b78d)
 
 ## Mikrokontroler
-Kao glavnu komponentu naše upravljačke ploče smo koristili mikrokontroler PIC24FJ64GA002 čiji datasheet se nalazi na sljedećem [linku](https://www.google.com/aclk?sa=l&ai=DChcSEwjJ0rLBx-GDAxXfN9QBHQVQCA8YABAAGgJvYQ&ase=2&gclid=CjwKCAiA75itBhA6EiwAkho9ey0H5o7jWS6IP2-PbG3rBCxK1t1a2GHUjS_7Zb4GPZhemWuP1AG9cBoCtU0QAvD_BwE&ei=ekemZe_0EuuW9u8PxOaxqA8&sig=AOD64_1i-6gm9JBEB6JgMeamjpw_bkZMBA&q&sqi=2&nis=4&adurl&ved=2ahUKEwjvmajBx-GDAxVri_0HHURzDPUQ0Qx6BAgJEAE). Mikrokontroler se sastoji od 28 pinova od kojih je par ostalo neiskorišteno, kao na primjer pinovi za oscilator, jer nam je bila dovoljna realizacija sa internim oscilatorom koji osciluje na 8 MHz. Prvi korak u realizaciji električne šeme nakon dodavanja mikrokontrolera jeste povezivanje pinova za napajanje u skladu sa preporukama proizvođača. Pinovi 28 i 13, koji nose naziv VDD , predstavljaju pinove za napajanje između kojih smo povezali kondenzatore za razdvajanje sa masom, kapacitivnosti 100 nF. Pin broj 20 pod nazivom VCAP/VDDCORE vezujemo za masu preko kondenzatora od 10 uF, a pin 19 (DISVREG) vežemo na masu čime omogućujemo interne regulatore.
+Kao glavnu komponentu naše upravljačke ploče smo koristili mikrokontroler PIC24FJ64GA002 čiji datasheet se nalazi na sljedećem [linku](https://www.google.com/aclk?sa=l&ai=DChcSEwjJ0rLBx-GDAxXfN9QBHQVQCA8YABAAGgJvYQ&ase=2&gclid=CjwKCAiA75itBhA6EiwAkho9ey0H5o7jWS6IP2-PbG3rBCxK1t1a2GHUjS_7Zb4GPZhemWuP1AG9cBoCtU0QAvD_BwE&ei=ekemZe_0EuuW9u8PxOaxqA8&sig=AOD64_1i-6gm9JBEB6JgMeamjpw_bkZMBA&q&sqi=2&nis=4&adurl&ved=2ahUKEwjvmajBx-GDAxVri_0HHURzDPUQ0Qx6BAgJEAE). Mikrokontroler se sastoji od 28 pinova od kojih je par ostalo neiskorišteno, kao na primjer pinovi za oscilator, jer nam je bila dovoljna realizacija sa internim oscilatorom koji osciluje na 8 MHz. Prvi korak u realizaciji električne šeme nakon dodavanja mikrokontrolera jeste povezivanje pinova za napajanje u skladu sa preporukama proizvođača. Pinovi 28 i 13, koji nose naziv VDD , predstavljaju pinove za napajanje između kojih smo povezali kondenzatore za razdvajanje sa masom, kapacitivnosti 100 nF. Pin broj 20 pod nazivom VCAP/VDDCORE vezujemo za masu preko kondenzatora od 10 uF, a pin 19 (DISVREG) vežemo na masu čime omogućujemo interne regulatore. Pinovi broj 8 i 27 pod nazivom VSS spojeni su na masu.
 
 ![napajanje](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/73648570-1801-4933-8b32-a13b195227d5)
 
@@ -17,6 +17,12 @@ Da bismo programirali mikrokontroler pomoću PICkit 3 programatora moramo obezbj
 
 ![prog](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/fdf0d916-b647-40a2-a968-57548c6d8ea7)
 
+## WiFi komponenta
+
+Kao što je opisano u dijelu dokumentacije o izboru komponenti, korištena komponenta za realizaciju Wireless prenosa podataka je WRL-17149 bazirana na ESP8266-01 modulu. Ova komponenta sastoji se od ukupno 8 pinova: GND (masa), IO2 i IO0 (pinovi opšte namjene), RX i TX (pinovi interfejsa UART komunikacije), EN (omogućenje rada komponente), RST (pin za reset) i VCC (napajanje). Preporučeno napajanje komponente je +3.3V stoga smo pin za napajanje tako i spojili, GND pin naravno ide na masu. Prema datasheet-u uređaja možemo pronaći da se omogućenje uređaja vrši kratkim spajanjem EN pina na visok naponski nivo. Reset uređaja je aktivan na nizak naponski nivo, ali pošto nam nije neophodan onda smo ga _pull up_ otpornikom povezali na visok naponski nivo prema preporukama iz datasheet-a. Pinovi opšte namjene nam takođe nisu od značaja te njih nismo povezivali. Ono što je od značaja jeste komunikacija ove komponente sa mikrokontrolerom što se obavlja preko UART protokola. U ovu svrhu sa mikrokontrolera smo rezervisali jedan UART modul, a pinove 23 i 24 (RB12 i RB13) smo odabrali kao pinove za TX i RX linije veze sa pinovima WiFi komponente. Ovi pinovi imaju mogućnost remapiranja, što je neophodno kako bi se u firmware-u definisali kao pinovi za UART komunikaciju. Sljedeća slika prikazuje dio šeme koji pokazuje povezivanje WiFi komponente sa mikrokontrolerom.
+
+![wifi](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/23941ab2-9c93-44ae-90fc-926551639405)
+
 Za komunikaciju mikrokontrolera sa ostalim periferijama koristićemo I2C, SPI i UART interfejse.
 I2C pinovi su definisani kao SCL i SDA pinovi pod rednim brojem 17 i 18.
 Linije komunikacije SDA i SCL smo spojili preko pullup otpornika na napajanje.
@@ -28,6 +34,3 @@ Pinovi RB15, RB7, RB3 i RB2 su predefinisani i koristimo ih za SPI komunikaciju 
 - SDO (Serial data output)
 
 U svrhu kreiranja pristupnog porta za povezivanje sa postojećom pločom koristili smo predefinisane pinove RB5 i RB6 koji zapravo predstavljaju linije potrebne za I2C komunikaciju.
-Da bismo omogućili WiFi, koristili smo modul ESP8266 koji komunicira preko UART interfejsa.
-Iz tog razloga, RX liniju navedenog modula povezujemo sa predefinisanim pinom RB13, a TX povezujemo sa pinom RB12.
-Modul ESP8266 dovodimo na napajanje i masu, dok pinove RST i EN spajamo na visok logički nivo (3.3 V).
