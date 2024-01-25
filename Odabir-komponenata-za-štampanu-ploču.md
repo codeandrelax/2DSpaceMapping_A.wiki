@@ -4,14 +4,14 @@ Kao osnovnu komponentu koristili smo mikrokontroler PIC24FJ64GA002-E/SO iz famil
 ![uc](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/7095963b-df45-4a96-b89c-d126dad24768)
 
 ## WiFi modul
-Komponenta koja služi za WiFi komunikaciju je WRL-17146 ploča proizvođača SparkFun Electronics čija je osnova ESP8266-01 WiFi modul. Ovaj modul se sastoji od WiFi antene, RF filtara i pojačavača koji omogućavaju bežičnu komunikaciju 802.11 b/g/n protokolom. Komunikacija sa komponentnom WRL-17146 sa strane mikrokontrolera obavlja se pomoću UART protokola. Pored pinova za RX i TX za UART komunikaciju komponenta sadrži pinove i za napajanje, masu, chip enable i reset. Preporučeni napon napajanja za ovu komponentu je 3.3V. Resetovanje se vrši dovođenjem niskog naponskog nivoa na reset pin, a omogućenje dovođenjem visokog naponskon nivoa na chip enable pin. Postoje još i dodatna dva GPIO pina koji u našoj primjeni nisu od interesa. Datasheet ove komponente koji opisuje sve pinove, načine povezivanja i komunikaciju dat je na sledećem [linku](https://www.microchip.ua/wireless/esp01.pdf). Ova komponenta rađena je _through hole _tehnologijom izrade.
+Komponenta koja služi za WiFi komunikaciju je WRL-17146 ploča proizvođača SparkFun Electronics čija je osnova ESP8266-01 WiFi modul. Ovaj modul se sastoji od WiFi antene, RF filtara i pojačavača koji omogućavaju bežičnu komunikaciju 802.11 b/g/n protokolom. Komunikacija sa komponentnom WRL-17146 sa strane mikrokontrolera obavlja se pomoću UART protokola. Pored pinova za RX i TX za UART komunikaciju komponenta sadrži pinove i za napajanje, masu, chip enable i reset. Preporučeni napon napajanja za ovu komponentu je 3.3V. Resetovanje se vrši dovođenjem niskog naponskog nivoa na reset pin, a omogućenje dovođenjem visokog naponskon nivoa na chip enable pin. Postoje još i dodatna dva GPIO pina koji u našoj primjeni nisu od interesa. Datasheet ove komponente koji opisuje sve pinove, načine povezivanja i komunikaciju dat je na sledećem [linku](https://www.microchip.ua/wireless/esp01.pdf). Ova komponenta rađena je _through hole_ tehnologijom izrade.
 
 ![slika2](https://www.robotbanao.com/cdn/shop/products/esp-01-esp8266-arduino-compatible-serial-esp01-wifi-wireless-transceiver-module-32482970173676.jpg?v=1634990558)
 
 ## Ostale komponente
 
 ### Prekidač sa dva stanja
-Da bismo omogućili programiranje mikrokontrolera ujedno sa njegovim radom i resetovanjem, MCLR pin mikrokontrolera povezujemo sa različitim kolima pomoću komponente prekidača sa dva stanja SLW-1276864-4A-D (_single pole double throw_) proizvođača CUI Devices. Datasheet ovog prekidača dat je na sledećem [linku](https://eu.mouser.com/datasheet/2/670/slw_1276864_4a_d-3240930.pdf). Prekidač je rađen _through hole _tehnologijom izrade.
+Da bismo omogućili programiranje mikrokontrolera ujedno sa njegovim radom i resetovanjem, MCLR pin mikrokontrolera povezujemo sa različitim kolima pomoću komponente prekidača sa dva stanja SLW-1276864-4A-D (_single pole double throw_) proizvođača CUI Devices. Datasheet ovog prekidača dat je na sledećem [linku](https://eu.mouser.com/datasheet/2/670/slw_1276864_4a_d-3240930.pdf). Prekidač je rađen Through Hole tehnologijom izrade.
 
 ![slika](https://www.cuidevices.com/products/image/getproductimage/694777?typecode=m)
 
