@@ -1,16 +1,14 @@
-Tema projektnog zadatka je projektovanje autonomnog vozila, a prvi korak u izradi jeste projektovanje štampane ploče.
-Štampanu ploču smo realizovali u programskom alatu KiCad.
-Za izradu smo koristili mikrokontroler PIC24FJ64GA002 čiji datasheet se nalazi na sljedećem [linku](https://www.google.com/aclk?sa=l&ai=DChcSEwjJ0rLBx-GDAxXfN9QBHQVQCA8YABAAGgJvYQ&ase=2&gclid=CjwKCAiA75itBhA6EiwAkho9ey0H5o7jWS6IP2-PbG3rBCxK1t1a2GHUjS_7Zb4GPZhemWuP1AG9cBoCtU0QAvD_BwE&ei=ekemZe_0EuuW9u8PxOaxqA8&sig=AOD64_1i-6gm9JBEB6JgMeamjpw_bkZMBA&q&sqi=2&nis=4&adurl&ved=2ahUKEwjvmajBx-GDAxVri_0HHURzDPUQ0Qx6BAgJEAE).
-Mikrokontroler se sastoji od 28 pinova od kojih je par ostalo neiskorišteno, kao na primjer pinovi za oscilator, jer nam je bila dovoljna realizacija sa internim oscilatorom koji osciluje na 8 MHz.
-Pinovi 28 i 13, koji nose naziv VDD , predstavljaju pinove za napajanje koje smo povezali preko sprežnih kondenzatora kapacitivnosti 100 nF.
-Pin broj 20 pod nazivom VCAP/VDDCORE vezujemo za masu preko kondenzatora, ako je regulator omogućen (DISVREG spojen na masu).
+Tema projektnog zadatka je projektovanje autonomnog vozila, a prvi korak u izradi jeste izrada električne šeme i projektovanje štampane ploče. Električnu šemu i štampanu ploču smo realizovali u programskom alatu KiCad.
 
-![image](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/2332457a-6f09-4a2b-bcdc-f8b36a5d1958)
+## Mikrokontroler
+Kao glavnu komponentu naše upravljačke ploče smo koristili mikrokontroler PIC24FJ64GA002 čiji datasheet se nalazi na sljedećem [linku](https://www.google.com/aclk?sa=l&ai=DChcSEwjJ0rLBx-GDAxXfN9QBHQVQCA8YABAAGgJvYQ&ase=2&gclid=CjwKCAiA75itBhA6EiwAkho9ey0H5o7jWS6IP2-PbG3rBCxK1t1a2GHUjS_7Zb4GPZhemWuP1AG9cBoCtU0QAvD_BwE&ei=ekemZe_0EuuW9u8PxOaxqA8&sig=AOD64_1i-6gm9JBEB6JgMeamjpw_bkZMBA&q&sqi=2&nis=4&adurl&ved=2ahUKEwjvmajBx-GDAxVri_0HHURzDPUQ0Qx6BAgJEAE).
+Mikrokontroler se sastoji od 28 pinova od kojih je par ostalo neiskorišteno, kao na primjer pinovi za oscilator, jer nam je bila dovoljna realizacija sa internim oscilatorom koji osciluje na 8 MHz. Prvi korak u realizaciji električne šeme nakon dodavanja mikrokontrolera jeste povezivanje pinova za napajanje u skladu sa preporukama proizvođača. Pinovi 28 i 13, koji nose naziv VDD , predstavljaju pinove za napajanje između kojih smo povezali kondenzatore za razdvajanje sa masom, kapacitivnosti 100 nF. Pin broj 20 pod nazivom VCAP/VDDCORE vezujemo za masu preko kondenzatora od 10 uF, a pin 19 (DISVREG) vežemo na masu čime omogućujemo interne regulatore.
 
-MCLR, pin broj 1, predstavlja pin za resetovanje uredjaja.
-S obzirom na to da je našu projektovanu pločicu potrebno naknadno testirati i programirati, MCLR pin spajamo na prekidač sa dva stanja.
-U prvom stanju povezujemo MCLR pin na 3.3 V preko otpornika od 330 Ohma i 10 kOhma i na masu preko kondenzatora i jumpera kako bi odvojili kondenzatora od pina u slučaju potrebe za resetovanjem.
-U drugom slučaju, MCLR pin spajamo na odgovarajući konektor koji služi za programiranje.
+![napajanje](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/2593270e-5112-4dbe-999b-7307b5ddb20e)
+
+MCLR, pin broj 1, predstavlja pin za resetovanje uredjaja. S obzirom na to da je našu projektovanu pločicu potrebno naknadno testirati i programirati, MCLR pin spajamo na prekidač sa dva stanja. U prvom stanju povezujemo MCLR pin na 3.3 V preko otpornika od 330 Ohma i 10 kOhma što predstavlja nominalan režim rada mikrokontrolera, a sa druge strane preko kondenzatora i tastera na masu kako bi pritiskom tastera kratko spojili MCRL pin na masu u slučaju potrebe za resetovanjem. U drugom slučaju, MCLR pin spajamo na odgovarajući konektor koji služi za programiranje pomoću PICkit 3 programatora. Odabrani parametri otpornika i kondenzatora koji su korišteni takođe prate preporuke proizvođača. Ove preporuke prikazaćemo na sljedećoj slici.
+
+![preporuka](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/08312611-eef0-4295-be2b-5bf9b7f8c9e3)
 
 Pinovi RB0 i RB1  su predefinisani za programiranje štampane ploče.
 Za komunikaciju mikrokontrolera sa ostalim periferijama koristićemo I2C, SPI i UART interfejse.
