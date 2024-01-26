@@ -17,13 +17,17 @@ Da bismo programirali mikrokontroler pomoću PICkit 3 programatora moramo obezbj
 
 ![prog](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/fdf0d916-b647-40a2-a968-57548c6d8ea7)
 
-## WiFi komponenta
+## Spajanje WiFi komponente
 
 Kao što je opisano u dijelu dokumentacije o izboru komponenti, korištena komponenta za realizaciju Wireless prenosa podataka je WRL-17149 bazirana na ESP8266-01 modulu. Ova komponenta sastoji se od ukupno 8 pinova: GND (masa), IO2 i IO0 (pinovi opšte namjene), RX i TX (pinovi interfejsa UART komunikacije), EN (omogućenje rada komponente), RST (pin za reset) i VCC (napajanje). Preporučeno napajanje komponente je +3.3V stoga smo pin za napajanje tako i spojili, GND pin naravno ide na masu. Prema datasheet-u uređaja možemo pronaći da se omogućenje uređaja vrši kratkim spajanjem EN pina na visok naponski nivo. Reset uređaja je aktivan na nizak naponski nivo, ali pošto nam nije neophodan onda smo ga _pull up_ otpornikom povezali na visok naponski nivo prema preporukama iz datasheet-a. Pinovi opšte namjene nam takođe nisu od značaja te njih nismo povezivali. Ono što je od značaja jeste komunikacija ove komponente sa mikrokontrolerom što se obavlja preko UART protokola. U ovu svrhu sa mikrokontrolera smo rezervisali jedan UART modul, a pinove 23 i 24 (RB12 i RB13) smo odabrali kao pinove za TX i RX linije veze sa pinovima WiFi komponente. Ovi pinovi imaju mogućnost remapiranja, što je neophodno kako bi se u firmware-u definisali kao pinovi za UART komunikaciju. Sljedeća slika prikazuje dio šeme koji pokazuje povezivanje WiFi komponente sa mikrokontrolerom.
 
 ![wifi](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/dc0bfa11-a960-4eb9-bad0-339e1183a32e)
 
 ## Spajanje ivičnog konektora
+
+U dijelu dokumentacije vezanog za ivični konektor smo prikazali kreirani simbol i dali objašnjenje o pinovima našeg konektora. Dakle, ono što nam nudi već postojeća štampana ploča je mogućnost napajanja naše upravljačke ploče koristeći se sklopovima i regulatorima postojeće, a koja svoje napajanje dobija sa eksternih baterija. Stoga su nam od značaja pinovi 2 i 7 ivičnog konektora koji nam obezbjeđuju referetne napone mase i napajanja za čitavu upravljačku ploču. Pored ova dva pina od značaja su nam i pinovi 4 i 5 ivičnog konektora koji predstavljaju pinove za I2C komunikaciju, SDA i SCL respektivno. Da bismo ostvarili ovu komunikaciju sa strane mikrokontrolera, moramo rezervisati jedan I2C modul. Pošto su pinovi mikrokontrolera za I2C komunikaciju predefinisani od strane proizvođača, onda njih koristimo za povezivanje. Ti pinovi su pin 17 (RB8) za SCL liniju i pin 18 (RB9) za SDA liniju. Ono što je bitno da I2C komunikaciju jeste da ove linije moramo povezati _pull up_ otpornicima na visok naponski nivo da bi obezbjedili ispravnu komunikaciju, pa je to učinjeno pomoću dva otpornika otpornosti 4.7 kOma. Ono što je još bitno napomenuti je da smo dodali dvije testne tačke povezane na linije napajanja, da bismo se uvjerili da je napajanje koje dobija naš mikrokontroler nakon povezivanja sa postojećom pločom korektno. Dio šeme koji prikazuje spajanje ivičnog konektora sa mikrokontrolerom je dat na sljedećoj slici.
+
+![edge](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/b0ba29d7-26da-4242-b7f9-355224ab9b03)
 
 Za komunikaciju mikrokontrolera sa ostalim periferijama koristićemo I2C, SPI i UART interfejse.
 I2C pinovi su definisani kao SCL i SDA pinovi pod rednim brojem 17 i 18.
