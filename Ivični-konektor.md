@@ -1,4 +1,4 @@
-Da bismo povezali našu upravljačku ploču sa već postojećom štampanom pločom morali smo da kreiramo ivični konektor (_Edge Connector_). Ovaj konektor sastoji se od 25 pristupnih pinova koji služe da poveže vanjsku upravljačku ploču sa postojećom i da obezbjedi kontrolu njenog rada. Prvi korak ka kreiranju ovog konektora je bio pronalazak datasheet-ova i tehničke specifikacije mehaničkih dijelova i dimenzija samog konektora. Dimenzije koje su korištene pri izradi su date na sljedećim slikama.
+Da bismo povezali našu upravljačku ploču sa već postojećom štampanom pločom morali smo da kreiramo ivični konektor (_Edge Connector_). Ovaj konektor sastoji se od 25 pristupnih pinova koji služe da povežu vanjsku upravljačku ploču sa postojećom i da obezbjede kontrolu njenog rada. Prvi korak ka kreiranju ovog konektora je bio pronalazak datasheet-ova i tehničke specifikacije mehaničkih dijelova i dimenzija samog konektora. Dimenzije koje su korištene pri izradi su date na sljedećim slikama.
 
 ![konn](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/7b6bd5fc-ccd5-4350-9759-27fc081415a0)
 
