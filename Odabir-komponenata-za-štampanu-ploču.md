@@ -1,6 +1,7 @@
 ## Mikrokontroler
 Kao osnovnu komponentu koristili smo mikrokontroler PIC24FJ64GA002-E/SO iz familije mikrokontrolera PIC24FJ64GAxx proizvođača Microchip. Ovaj mikrokontroler je 16-bitni mikrokontroler koji dolazi u pakovanju sa 28 pinova. Ukupno ima 21 I/O pin, od čega je 16 moguće remapirati. Mikrokontroler ima 64KB trajne fleš memorije i 8KB RAM memorije. Pored mogućnosti povezivanja vanjskih oscilatora, sadrži interni oscilator koji obezbjeđuje taktni signal na frekvenciji od 8MHz, uz mogućnost povećanja takta upotrebom PLL-a do 32MHz. Mikrokontroler sadrži po 2 modula za UART, SPI i I2C, 10-bitni AD konvertor sa 10 kanala i frekvencijom odmjeravanja od 500 kHz kao i mnogim drugim naprednim periferijama. Datasheet mikrokontrolera se nalazi na sljedećem [linku](https://pdf1.alldatasheet.com/datasheet-pdf/view/515094/MICROCHIP/PIC24FJ64GA002.html). Odabrana komponenta mikrokontrolera je rađena SMD tehnologijom izrade.
 
+
 ![uc](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/46d4cd07-95ee-43e4-a08d-df79b935bfdd)
 
 ## WiFi modul
