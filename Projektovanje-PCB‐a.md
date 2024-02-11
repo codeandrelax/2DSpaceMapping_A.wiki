@@ -1,0 +1,12 @@
+Nakon kreirane električne šeme sledeći korak je bio projektovanje štampane ploče. Prva stvar koja se morala uraditi jeste pronalazak otisaka i 3D modela svih komponenata koje smo koristili u šemi i koje ćemo naručiti za stvarnu izradu. Sve komponente se naručuju putem distributera [Mouser](https://eu.mouser.com/), a otiske i 3D modele svih komponenta smo preuzeli sa web-sajta [Component Search Engine](https://componentsearchengine.com/). Preuzimanje se vrši jednostavno, potrebno je samo pronaći serijski broj komponente sa sajta distributera te ga prekopirati u pretraživač komponenata. Nakon toga preuzimanje je jednostavno izborom željene komponente koju pretraživač pronađe. Kada smo pronašli sve potrebne otiske i modele, krenuli smo sa projektovanjem PCB-a. Prvi korak bio je samo pozicioniranje komponenti na način da se rutiranje obavi na što lakši i bolji način. Naravno, morali smo poštovati neke važne stavke, kao što su pozicije razdvojnih kondenzatora što bliže mikrokontroleru, pozicioniranje WiFi modula tako da ispod RF dijela ne bude pločica, odgovarajuća pozicija ivičnog konektora, itd. Konačan raspored komponenti je kao na sljedećoj slici.
+
+![slika1](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/d5b6b02b-0137-481d-8d26-07d1756ce02b)
+
+Kada smo rasporedili komponente, prešli smo na rutiranje. Za ploču smo odabrali da bude dvoslojna. Donji sloj iskoristili smo kao _ground plane_ odnosno, uzemljenje svih komponenti se vršilo na donjem sloju ploče. Na gornjem sloju vršili smo povezivanje svih signalnih pinova kao i 3.3V napajanja. Signalne linije su debljine 0.3 mm, dok su linije napajanje šire i iznose 0.5 mm. Naravno neke veze su morale presijecati jedne drugu, pa smo zbog toga morali kreirati _vie_ koje prolaze kroz donji sloj te se vraćaju nazad. Za ova presijecanja smo vodili računa da budu što kraća zbog toga što smo donji sloj "rezervisali" za uzemljenje. Izrutirana ploča je data na sljedećoj slici.
+
+![slika2](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/e1ab29d1-fd5e-4323-9abf-63f9ff3b0d7d)
+
+Pošto smo pored otisaka prikupili i 3D modele, onda imamo i dobru pretstavu o stvarnom izgledu naše ploče kada to pogledamo u alatu 3D Viewer.
+
+![sema_i_pcb](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/70ca6234-163c-4617-a347-905bf9201596)
+ 
