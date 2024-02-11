@@ -3,7 +3,7 @@ Dobro došli na Wiki stranicu projekta. Na ovoj stranici možete pronaći svu po
 ## Projekat - Autonomno vozilo
 
 * Mapiranje prostora oko vozila pomoću Lidara
-* Proširivost funkcionalnost putem standardnih serijskih interfejsa (UART, I2C, SPI)
+* Proširivost funkcionalnosti putem standardnih serijskih interfejsa (UART, I2C, SPI)
 * Korisnička GUI aplikacija koja preslikava prostor i daje instrukcije vozilu putem WiFi komunikacije
 
 ## Članovi tima
