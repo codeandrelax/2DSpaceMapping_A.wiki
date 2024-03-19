@@ -1,0 +1,28 @@
+## Izbor programskog jezika i opšte informacije
+
+Kao programski jezik za razvoj korisničke aplikacije odabran je jezik Python. Sve softverske komponente aplikacije razvijane su u datom programskom jeziku. Glavni razlog za izbor datog programskog jezika jeste jednostavnost jezika, efikasan i brz razvoj aplikacija kao i veliki broj dostupnih biblioteka koje su otvorenog koda, dobro dokumentovane i sa jasnim API-jem što omogućava još lakši razvoj aplikacija. 
+
+Biblioteke koje su korištene u svim softverskim komponenatama, kao i linkovi ka njihovim zvaničnim stranicama dati su u nastavku:
+* NumPy - https://numpy.org/
+* PyGame - https://www.pygame.org/news
+* websockets - https://websockets.readthedocs.io/en/stable/
+
+Biblioteka NumPy koristi se u svrhu efikasnih proračuna udaljenosti i poziva trigonometrijskih funkcija koje se koriste prilikom iscrtavanja. Biblioteka PyGame je osnovna biblioteka koja obezbjeđuje razne metode za jednostavan razvoj grafičkih interfejsa i sam rad simulatora kao i prikaz 2D mape prostorije u glavnoj aplikaciji. Biblioteka websockets koristi se za realizaciju WiFi komunikacije glavne aplikacije sa autonomnim vozilom (i simulatorom) i koja nudi razne metode za održavanje i slanje poruka putem WiFi.
+
+Sve softverske komponente projekta nalaze se u podfolderu _software_ glavnog foldera projekta (sa project grane), a one spadaju u jednu od dvije aplikacije - aplikacija simulatora LIDAR-a i aplikacija iscrtavanja prostora.
+
+## Simulator LIDAR senzora
+U svrhu razvoja i testiranja glavne korisničke aplikacije koja će vršiti mapiranje prostora oko autonomnog vozila prije realizacije samog vozila (hardware-a i firmware-a) bilo je potrebno razviti neku aplikaciju, koja će na visokom nivou simulirati kretanje vozila kroz zamišljenu prostoriju, te slanje podataka dobijenih od strane LIDAR senzora ka korisničkoj aplikaciji putem WiFi u svrhu prikaza istih na 2D mapi. Dakle, da bi se ubrzao razvoj i realizacija projekta, tokom čekanja na dostavljanje hardverskih komponenti, implementiran je simulator koji će omogućiti razvoj glavne korisničke aplikacije. Softverske komponente koje sačinjavaju aplikaciju simulatora sadržane su unutar _lidar_simulator_ podfoldera unutar software foldera. 
+
+Dakle, aplikaciju čine tri fajla sa izvornim kodom:
+* sensor.py
+* env.py
+* main.py
+
+Unutar sensor.py fajla nalazi se izvorni kod koji opisuje komponentu LIDAR senzora na visokom nivou. Ovaj fajl sadrži jednu klasu (LaserSensor) koja opisuje LIDAR sa osnovnim atributima koji čine neki LIDAR, kao što su opseg udaljenosti mjerenja i broj obrtaja u sekundi. Pored tih atributa, postoje i atributi značajni za izvršavanje simulatora, kao što su trenutna pozicija vozila, mapa prostorije i njene dimenzije. Unutar ovog fajla nalaze se dvije metode. Glavna metoda je metoda _sense_obstacles_ koja na zadatoj mapi prostora vrši jednu punu rotaciju lidara i sa određenom rezolucijom vrši mjerenja udaljenosti od potencijalnih prepreka. Kada završi rad vraća sve pronađene prepreke kao niz uređenih parova (rastojanje_od_prepreke, ugao_detekcije). Za svoj rad koristi drugu metodu klase, a to je metoda _distance_ koja vraća udaljenost tačke proslijeđene kao argument od trenutne pozicije vozila.
+
+Unutar env.py fajla nalazi se klasa buildEnviroment koja ima zadatak da upotrebom PyGame biblioteke izgradi GUI ekran na kojem će biti prikazana mapa prostorije koja se preslikava i kroz koju vozilo prolazi. Takođe sadrži neke bitne metode koje se tiču rada programa, a koje omogućavaju da se i u simulatoru primjeti rad LIDAR senzora, odnosno da se označe mjesta koje je LIDAR senzor skenirao tokom prolaska kroz prostoriju. Metoda _da_to_pos_ računa koordinate tačke prepreke u odnosu na njenu udaljenost i ugao detekcije, metoda _store_data_ čuva sve pronađene tačke prepreka i konačno metoda _show_data_ vrši njihovo iscrtavanje na isti ekran na kome se prikazuju i podaci. Ono što je bitno napomenuti u ovom dijelu je, da bi simulator ispravno radio, korisnik mora da obezbjedi tlocrt prostorije koju zamišljeno obilazi autonomno vozilo kao sliku u .png formatu sa nazivom _map.png_. Ova slika kao što je rečeno treba da bude tlocrt neke željene prostorije, takav da su zidovi prostorije popunjeni crnom bojom (ovo je ključno za rad detekcije prepreka kod metode iz sensor.py fajla). Primjer prostorije koja se koristi u ovom slučaju data je na sljedećoj slici.
+
+![map](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/505bd197-267e-4a42-ac49-77ef6df2e4d1)
+
+
