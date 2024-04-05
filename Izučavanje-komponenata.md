@@ -25,6 +25,7 @@ Servo High End Micro je brz, precizan, pouzdan i nudi dobar omjer cijene i perfo
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/91d4d21e-7b47-45a7-b93f-77722c037a30)
 
+Na sljedećem snimku prikazali smo praktični način realizacije i testiranje navedenog servo motora.
 
 https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/0c36e27c-0ad1-4302-996d-bce711930d2c
 
