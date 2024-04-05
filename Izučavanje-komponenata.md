@@ -15,4 +15,6 @@ Kako bismo testirali dati senzor, u kontekstu našeg projektnog zadatka, koristi
 U videu datom ispod, prikazana je praktična realizacija i način testiranja senzora.
 
 
-[2108.05781.pdf](https://github.com/codeandrelax/2DSpaceMapping_A/files/14882880/2108.05781.pdf)
+https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/060bc77c-a67c-4905-b959-ab47bbbd9804
+
+
