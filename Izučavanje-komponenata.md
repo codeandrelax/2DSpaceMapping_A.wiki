@@ -22,7 +22,8 @@ Datasheet IR Distance Click senzora je prikazan na sljedećem [linku](https://ww
 ## Servo High End Micro motor
 
 Analogni servo motor sa plastičnim zupčanikom u mikro veličini.
-Servo High End Micro je brz, precizan, pouzdan i nudi dobar omjer cijene i performansi. Zbog svoe visoke kvalitete izrade i upotrebe visokokvalitetnih komponenti, popularan je i među proizvođačima modela i u industriji.
+Servo High End Micro je brz, precizan, pouzdan i nudi dobar omjer cijene i performansi. Zbog svoje visoke kvalitete izrade i upotrebe visokokvalitetnih komponenti, popularan je i među proizvođačima modela i u industriji. 
+Kontrola rada servo motora vrši se kontrolnim PWM signalom koji generišemo sa upravljačke ploče. Frekvencija ovog PWM signala je 50Hz, a ugao zakretanja zavisi od faktora popune tog signala. Početnom uglu od 0 stepeni odgovara faktor popune od 2.5%, a maksimalnom uglu od 180 stepeni odgovara faktor popune od 12.5%.
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/91d4d21e-7b47-45a7-b93f-77722c037a30)
 
