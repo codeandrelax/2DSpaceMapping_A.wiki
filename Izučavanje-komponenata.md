@@ -1,9 +1,18 @@
-## IR_distance click senzor
+## IR Distance Click senzor
 
 U sklopu zahtjeva projektnog zadatka neophodno je bilo da se pozabavimo sa ograničenjima i preprekama na koje autonomno vozilo nailazi na svojoj putanji.
-Da bismo spriječili eventualne "sudare" i omogućili ispravno kretanje, koristili smo IR distance click senzor.
+Da bismo spriječili eventualne "sudare" i omogućili ispravno kretanje, koristili smo IR Distance Click senzor.
 
-IR distance click senzor je kompaktna dodatna ploča koja aplikaciji dodaje mogućnost mjerenja udaljenosti na osnovu infracrvenog zračenja. Ova ploča sadrži GP2Y0A60SZ0F, Sharpovu senzorsku jedinicu za mjerenje udaljenosti.
+IR Distance Click senzor je kompaktna dodatna ploča koja aplikaciji dodaje mogućnost mjerenja udaljenosti na osnovu infracrvenog zračenja. Ova ploča sadrži GP2Y0A60SZ0F, Sharpovu senzorsku jedinicu za mjerenje udaljenosti.
 To je senzor sastavljen od integrisane kombinacije PSD (detektor osjetljiv na položaj), IR LED (infracrvena dioda koja emituje svjetlost) i kruga za obradu signala.
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/94230048-44d9-4606-bf91-7185fe0c071b)
+
+Senzor može mjeriti udaljenost do objekta od 10 do 150 cm, koristeći metodu triangulacije za mjerenje udaljenosti.
+IR Distance Click je podržan mikroSDK kompatibilnom bibliotekom, koja uključuje funkcije koje pojednostavljuju razvoj softvera.
+
+Kako bismo testirali dati senzor, u kontekstu našeg projektnog zadatka, koristili smo LED diodu kojom smo signalizirali aktivnost senzora na datu udaljenost.
+U videu datom ispod, prikazana je praktična realizacija i način testiranja senzora.
+
+
+[2108.05781.pdf](https://github.com/codeandrelax/2DSpaceMapping_A/files/14882880/2108.05781.pdf)
