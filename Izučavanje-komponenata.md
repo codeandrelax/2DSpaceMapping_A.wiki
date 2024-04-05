@@ -18,3 +18,4 @@ U videu datom ispod, prikazana je praktična realizacija i način testiranja sen
 https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/060bc77c-a67c-4905-b959-ab47bbbd9804
 
 
+## Servo motor
