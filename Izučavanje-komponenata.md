@@ -18,8 +18,10 @@ U videu datom ispod, prikazana je praktična realizacija i način testiranja sen
 https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/060bc77c-a67c-4905-b959-ab47bbbd9804
 
 
-## Servo motor
+## Servo High End Micro motor
 
+Analogni servo motor sa plastičnim zupčanikom u mikro veličini.
+Servo High End Micro je brz, precizan, pouzdan i nudi dobar omjer cijene i performansi. Zbog svoe visoke kvalitete izrade i upotrebe visokokvalitetnih komponenti, popularan je i među proizvođačima modela i u industriji.
 
 https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/0c36e27c-0ad1-4302-996d-bce711930d2c
 
