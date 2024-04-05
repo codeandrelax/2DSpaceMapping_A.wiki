@@ -29,5 +29,6 @@ Na sljedećem snimku prikazali smo praktični način realizacije i testiranje na
 
 https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/0c36e27c-0ad1-4302-996d-bce711930d2c
 
+Datasheet servo motora je dat na sljedećem [linku](https://cdn-reichelt.de/documents/datenblatt/C160/033212_15_16_074420_SERVOS.pdf)
 
 
