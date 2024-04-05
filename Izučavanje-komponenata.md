@@ -23,6 +23,9 @@ https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/060bc77c-a67c-
 Analogni servo motor sa plastičnim zupčanikom u mikro veličini.
 Servo High End Micro je brz, precizan, pouzdan i nudi dobar omjer cijene i performansi. Zbog svoe visoke kvalitete izrade i upotrebe visokokvalitetnih komponenti, popularan je i među proizvođačima modela i u industriji.
 
+![image](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/91d4d21e-7b47-45a7-b93f-77722c037a30)
+
+
 https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/0c36e27c-0ad1-4302-996d-bce711930d2c
 
 
