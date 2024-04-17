@@ -39,6 +39,6 @@ Datasheet servo motora je dat na sljedećem [linku](https://cdn-reichelt.de/docu
 Za kompletnu realizaciju i funkcionalnost autonomnog vozila, neophodno je da testiramo i pokrenemo motore na tačkovima vozila. Naime, za pokretanje točkova potrebno je koristiti I2C interfejs. Da bismo pokrenuli točkove, treba da generišemo I2C signale koristeći mikrokontroler na našoj štampanoj  pločici, koja preko edge connector-a komunicira sa upravljačkom pločom samog vozila. Dalje, upravljačka ploča preko linija veze daje DC motorima točkova odgovarajuće upravljačke napone za kontrolu kretanja.  
 
 Na sljedećoj slici prikazano je vozilo sa točkovima i motorima, i upravljačkom pločom samog vozila.
+![viber_image_2024-04-17_15-21-24-826](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/27bcdff6-c9fd-4142-a071-775be83971fe)
 
-![viber_image_2024-04-17_15-21-24-826](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/73fccd63-2342-4331-8804-154d4a42d5ac)
 
