@@ -34,5 +34,5 @@ https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/0c36e27c-0ad1-
 Datasheet servo motora je dat na sljedećem [linku](https://cdn-reichelt.de/documents/datenblatt/C160/033212_15_16_074420_SERVOS.pdf).
 
 
-## WiFi modul - ESP8266-01
+## Pokretanje motora na točkovima
 
