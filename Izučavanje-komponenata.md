@@ -50,6 +50,7 @@ Kada je riječ o željenom načinu kretanja točkova, neophodno je podešavanje 
 
 U nastavku je dat gif sa prikazom kretanja vozila unaprijed i pri maksimalnoj brzini:
 
-![t](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/3234664d-8aa4-4bfc-8e8a-6704e6388699)
+
+![l](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/f13ff904-0811-477a-a169-5b4e5ba01114)
 
 
