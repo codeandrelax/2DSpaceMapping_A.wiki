@@ -43,3 +43,12 @@ Na sljedećoj slici prikazano je vozilo sa točkovima i motorima, i upravljačko
 ![viber_image_2024-04-17_15-21-24-826](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/27bcdff6-c9fd-4142-a071-775be83971fe)
 
 Konfiguracija I2C interfejsa treba da bude takva da mozemo da komuniciramo sa I2C drajverom PCA9633, koji onda na svoja 4 izlaza generiše PWM signal i na taj način pokreće [kontroler](https://www.ti.com/lit/ds/symlink/drv8833c.pdf?ts=1712659810953).
+
+Kada je riječ o željenom načinu kretanja točkova, neophodno je podešavanje kroz konfiguraciju registara PCA9633 modula, preko I2C interfejsa, u skladu sa datim vrijednostima u tabeli:
+
+![image](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/e5ea63fd-a14f-45b7-987c-e33670da7830)
+
+U nastavku je dat gif sa prikazom kretanja vozila unaprijed i pri maksimalnoj brzini:
+
+
+
