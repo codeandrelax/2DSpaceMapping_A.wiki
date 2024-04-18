@@ -36,13 +36,13 @@ Datasheet servo motora je dat na sljedećem [linku](https://cdn-reichelt.de/docu
 
 ## Pokretanje motora na točkovima
 
-Za kompletnu realizaciju i funkcionalnost autonomnog vozila, neophodno je da testiramo i pokrenemo motore na tačkovima vozila. Naime, za pokretanje točkova potrebno je koristiti I2C interfejs. Da bismo pokrenuli točkove, treba da generišemo I2C signale koristeći mikrokontroler na našoj štampanoj  pločici, koja preko edge connector-a komunicira sa upravljačkom pločom samog vozila. Dalje, upravljačka ploča preko linija veze daje DC motorima točkova odgovarajuće upravljačke napone za kontrolu kretanja.  
+Za kompletnu realizaciju i funkcionalnost autonomnog vozila, neophodno je da testiramo i pokrenemo motore na točkovima vozila. Naime, za pokretanje točkova potrebno je koristiti I2C interfejs. Da bismo pokrenuli točkove, treba da generišemo I2C signale koristeći mikrokontroler na našoj štampanoj  pločici, koja preko edge connector-a komunicira sa upravljačkom pločom samog vozila. Dalje, upravljačka ploča preko linija veze daje DC motorima točkova odgovarajuće upravljačke napone za kontrolu kretanja.  
 
 Na sljedećoj slici prikazano je vozilo sa točkovima i motorima, i upravljačkom pločom samog vozila.
 
 ![viber_image_2024-04-17_15-21-24-826](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/27bcdff6-c9fd-4142-a071-775be83971fe)
 
-Konfiguracija I2C interfejsa treba da bude takva da mozemo da komuniciramo sa I2C drajverom PCA9633, koji onda na svoja 4 izlaza generiše PWM signal i na taj način pokreće [kontroler](https://www.ti.com/lit/ds/symlink/drv8833c.pdf?ts=1712659810953).
+Konfiguracija I2C interfejsa treba da bude takva da možemo da komuniciramo sa I2C drajverom PCA9633, koji onda na svoja 4 izlaza generiše PWM signal i na taj način pokreće [kontroler](https://www.ti.com/lit/ds/symlink/drv8833c.pdf?ts=1712659810953).
 
 Kada je riječ o željenom načinu kretanja točkova, neophodno je podešavanje kroz konfiguraciju registara PCA9633 modula, preko I2C interfejsa, u skladu sa datim vrijednostima u tabeli:
 
@@ -52,5 +52,41 @@ U nastavku je dat gif sa prikazom kretanja vozila unaprijed i pri maksimalnoj br
 
 
 ![l](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/f13ff904-0811-477a-a169-5b4e5ba01114)
+
+## Wi-Fi modul - ESP8266-01
+
+U dijelu implementacije  ovog projekta koristili smo Wi-Fi modul ESP8266-01. Kako bismo na adekvatan i što efikasniji način riješili naš problem, bilo je potrebno proučiti princip rada ovog modula. 
+
+ESP8266-01 predstavlja bežični SoC koji se vrlo često koristi u kombinaciji sa mikrokontrolerom za potrebe bežične komunikacije. Sam modul omogućava mikrokontroleru da pristupi Wi-Fi mreži. Postoji više verzija modula ESP8266, a uglavnom se međusobno razlikuju po broju GPIO pinova. U slučaju modula ESP8266-01 postoje dva GPIO pina. Pored njih imamo pinove za napajanje i masu (VCC i GND), pin za reset modula aktivan na nizak logički nivo, CH_PD  pin za omogućenje modula (chip enable pin) aktivan na visok logički nivo, kao i TX i RX pinove za serijsku komunikaciju (komunikaciju putem UART-a).  Na slici ispod možemo vidjeti izgled modula, kao i raspored pinova.
+
+Napon koji je potreban dovesti za ispravan rad modula kreće se od 3 do 3.6V. Dakle, modul koristi logiku od 3.3V i svi naponi iznad 3.6V bi doveli do oštećenja i neispravnog rada modula. Kao što smo već naveli, prednost korišćenja ovog modula jeste jednostavnost, male dimenzije i povoljna cijena, ali se nedostaci ogledaju u ograničenoj dostupnoj memoriji i broju GPIO pinova.  U svrhe ovog projekta modul zadovoljava sve potrebe i stoga je korišten. 
+
+Što se tiče hardverskog pristupa, pored pinova za masu i napajanje, koristili smo pinove RX i TX koji su povezani sa predefinisanim pinovima na mikrokontroleru, a u svrhu ostvarenja serijske komunikacije putem UART protokola.
+
+ESP8266-01 modul dolazi sa već instaliranim AT firmware-om. Time je podržana komunikacija modula sa mikrokontrolerom putem jednostavnih AT komandi. Komande se šalju modulu putem serijske veze (UART) kako bi se obavile neke akcije ili podesile odgovarajuće postavke. Slanjem komande AT modul šalje odgovor OK i time dobijamo potvrdu da je modul spreman za rad.
+
+Ovaj modul može da radi u tri različita režima: 
+     1.Access Point (AP)
+     2.Station (STA)
+     3.Oboje istovremeno
+Ukoliko se konfiguriše kao AP, ponaša se kao dostupna Wi-Fi mreža i omogućava drugim uređajima da se povežu. U suštini omogućava se komunikacija između Wi-Fi modula i uređaja koji se poveže. Ukoliko se konfiguriše u drugom režimu, tada se Wi-Fi modul može povezati na neku internet mrežu i svi uređaji koji su povezani na tu mrežu mogu komunicirati s modulom.
+
+Primjer komande koja omogućava konfiguraciju modula u režimu AP:
+               AT+CWMODE=2  
+Nakon što je odabran režim rada Wi-Fi modula, korisno bi bilo povezati se na neku mrežu, što činimo sljedećom komandom, pri čemu Wi-FiNetwork  i Password zamjenjujemo stvarnim nazivom i šifrom:
+               AT+CWJAP= “Wi-FiNetwork”,“Password” 
+
+Neke od osnovnih AT komandi su date na sljedećem linku:
+https://www.pridopia.co.uk/pi-doc/ESP8266ATCommandsSet.pdf
+
+Dok je detaljan skup AT instrukcija dostupan na sljedećem linku:
+https://www.espressif.com/sites/default/files/4a-esp8266_at_instruction_set_en_v1.5.4_0.pdf
+
+U suštini, princip rada modula se zasniva na tome da putem serijske veze (UART protokol) ostvarujemo komunikaciju između mikrokontrolera i Wi-Fi modula, zatim slanjem AT komandi modulu omogućavamo njegovo podešavanje, ali i izvršavanje određenih akcija.
+ 
+UART komunikacija se vrši između mikrokontrolera i Wi-Fi modula, na način da se TX linija na mikrokontroleru povezuje sa RX linijom Wi-Fi modula i obratno. Tipična brzina prenosa iznosi 115 200 bps, zato je potrebno uskladiti istu brzinu i na strani mikrokontrolera i modula. Mikrokonroler šalje AT komande modulu putem UART komunikacije, zatim modul nakon što primi komandu, izvršava određenu akciju i može da pošalje povratnu informaciju putem UART komunikacije. 
+
+
+
 
 
