@@ -70,6 +70,7 @@ Napon koji je potreban dovesti za ispravan rad modula kreće se od 3 do 3.6V. Da
 ESP8266-01 modul dolazi sa već instaliranim AT firmware-om. Time je podržana komunikacija modula sa mikrokontrolerom putem jednostavnih AT komandi. Komande se šalju modulu putem serijske veze (UART) kako bi se obavile neke akcije ili podesile odgovarajuće postavke. Slanjem komande AT modul šalje odgovor OK i time dobijamo potvrdu da je modul spreman za rad.
 
 Ovaj modul može da radi u tri različita režima: 
+
      1.Access Point (AP)
      2.Station (STA)
      3.Oboje istovremeno
