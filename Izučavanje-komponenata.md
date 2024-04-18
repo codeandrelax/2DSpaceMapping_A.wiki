@@ -59,6 +59,10 @@ U dijelu implementacije  ovog projekta koristili smo Wi-Fi modul ESP8266-01. Kak
 
 ESP8266-01 predstavlja bežični SoC koji se vrlo često koristi u kombinaciji sa mikrokontrolerom za potrebe bežične komunikacije. Sam modul omogućava mikrokontroleru da pristupi Wi-Fi mreži. Postoji više verzija modula ESP8266, a uglavnom se međusobno razlikuju po broju GPIO pinova. U slučaju modula ESP8266-01 postoje dva GPIO pina. Pored njih imamo pinove za napajanje i masu (VCC i GND), pin za reset modula aktivan na nizak logički nivo, CH_PD  pin za omogućenje modula (chip enable pin) aktivan na visok logički nivo, kao i TX i RX pinove za serijsku komunikaciju (komunikaciju putem UART-a).  Na slici ispod možemo vidjeti izgled modula, kao i raspored pinova.
 
+![Capture1](https://github.com/codeandrelax/2DSpaceMapping_A/assets/128183905/636c93f6-029b-4ecd-9be9-8505cb048425)
+
+![Capture](https://github.com/codeandrelax/2DSpaceMapping_A/assets/128183905/0f0e2bfd-90a0-46d6-ab35-484a812944f5)
+
 Napon koji je potreban dovesti za ispravan rad modula kreće se od 3 do 3.6V. Dakle, modul koristi logiku od 3.3V i svi naponi iznad 3.6V bi doveli do oštećenja i neispravnog rada modula. Kao što smo već naveli, prednost korišćenja ovog modula jeste jednostavnost, male dimenzije i povoljna cijena, ali se nedostaci ogledaju u ograničenoj dostupnoj memoriji i broju GPIO pinova.  U svrhe ovog projekta modul zadovoljava sve potrebe i stoga je korišten. 
 
 Što se tiče hardverskog pristupa, pored pinova za masu i napajanje, koristili smo pinove RX i TX koji su povezani sa predefinisanim pinovima na mikrokontroleru, a u svrhu ostvarenja serijske komunikacije putem UART protokola.
@@ -72,9 +76,9 @@ Ovaj modul može da radi u tri različita režima:
 Ukoliko se konfiguriše kao AP, ponaša se kao dostupna Wi-Fi mreža i omogućava drugim uređajima da se povežu. U suštini omogućava se komunikacija između Wi-Fi modula i uređaja koji se poveže. Ukoliko se konfiguriše u drugom režimu, tada se Wi-Fi modul može povezati na neku internet mrežu i svi uređaji koji su povezani na tu mrežu mogu komunicirati s modulom.
 
 Primjer komande koja omogućava konfiguraciju modula u režimu AP:
-               AT+CWMODE=2  
+AT+CWMODE=2  
 Nakon što je odabran režim rada Wi-Fi modula, korisno bi bilo povezati se na neku mrežu, što činimo sljedećom komandom, pri čemu Wi-FiNetwork  i Password zamjenjujemo stvarnim nazivom i šifrom:
-               AT+CWJAP= “Wi-FiNetwork”,“Password” 
+AT+CWJAP= “Wi-FiNetwork”,“Password” 
 
 Neke od osnovnih AT komandi su date na sljedećem linku:
 https://www.pridopia.co.uk/pi-doc/ESP8266ATCommandsSet.pdf
