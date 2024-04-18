@@ -74,6 +74,7 @@ Ovaj modul može da radi u tri različita režima:
 1.Access Point (AP)
 2.Station (STA)
 3.Oboje istovremeno
+
 Ukoliko se konfiguriše kao AP, ponaša se kao dostupna Wi-Fi mreža i omogućava drugim uređajima da se povežu. U suštini omogućava se komunikacija između Wi-Fi modula i uređaja koji se poveže. Ukoliko se konfiguriše u drugom režimu, tada se Wi-Fi modul može povezati na neku internet mrežu i svi uređaji koji su povezani na tu mrežu mogu komunicirati s modulom.
 
 Primjer komande koja omogućava konfiguraciju modula u režimu AP:
