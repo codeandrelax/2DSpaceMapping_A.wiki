@@ -30,3 +30,11 @@ Konačno, primjer rada simulatora je kratko ilustrovan na sljedećem gif-u.
 
 ![lidar](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/61eeb513-02dd-42ce-9445-1d3b542ee193)
 
+##Aplikacija iscrtavanja prostora
+
+Nakon aplikacije koja simulira rad LIDAR-a, bilo je potrebno razviti aplikaciju koja će na odgovarajući način iscrtavati mapirani prostor na osnovu podataka koje šalje LIDAR. Aplikacija je sadržana u fajlu main.py koji se nalazi u folderu space_mapping.
+
+Unutar main.py fajla nalazi se glavni program koji putem Wi-Fi komunikacije prima podatke od aplikacije koja simulira rad LIDAR-a. Iz tog razloga koristimo biblioteku websockets.  Koristimo funkciju receiver koja se izvršava kada stigne poruka preko websocket-a , zatim podatke pohranjujemo u varijablu lidar_data.
+
+Funkcija da_to_pos pretvara podatke koje šalje LIDAR, a to su udaljenost i ugao u odgovarajuće prostorne koordinate. Zatim imamo funkciju screen_update koja služi za ažuriranje ekrana. Prvo se iscrta ekran bijele boje. Zatim se analiziraju podaci primljeni s LIDAR-a i iscrtava se kružnica za svaku detektovanu prepreku. 
+
