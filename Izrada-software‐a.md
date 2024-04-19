@@ -44,3 +44,4 @@ Da bi se smanjio računski udio sa strane firmware-a i mikrokontrolera, u ovoj a
 
 Podešavanjem globalne varijable SIMULATOR obezbjeđuje se izbor režima rada (0 - podaci sa aut. vozila, 1 - korištenje simulatora). Takođe, ako se radi sa stvarnim autonomnim vozilom potrebno je podesiti i njegovu IP adresu, kroz globalnu varijablu ROBOT_IP_ADDR.
 
+![app-ezgif com-video-to-gif-converter](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/c7a4f68b-f53d-4806-881d-30c056ad4fb0)
