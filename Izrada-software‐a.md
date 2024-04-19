@@ -30,7 +30,7 @@ Konačno, primjer rada simulatora je kratko ilustrovan na sljedećem gif-u.
 
 ![lidar](https://github.com/codeandrelax/2DSpaceMapping_A/assets/117661784/61eeb513-02dd-42ce-9445-1d3b542ee193)
 
-##Aplikacija iscrtavanja prostora
+## Aplikacija iscrtavanja prostora
 
 Nakon aplikacije koja simulira rad LIDAR-a, bilo je potrebno razviti aplikaciju koja će na odgovarajući način iscrtavati mapirani prostor na osnovu podataka koje šalje LIDAR. Aplikacija je sadržana u fajlu main.py koji se nalazi u folderu space_mapping.
 
