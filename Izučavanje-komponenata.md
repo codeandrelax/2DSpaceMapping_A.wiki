@@ -96,7 +96,7 @@ Na slici je prikazan način povezivanja mikrokontrolera i USB UART modula:
 
 ![usbbb](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/79966e0d-3021-43b6-8b09-84e7cc8d9cb7)
 
-
+![wifi](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/339da221-b516-4cbd-b86a-adc051ad4924)
 
 
 
