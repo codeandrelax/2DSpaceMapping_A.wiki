@@ -93,6 +93,7 @@ U suštini, princip rada modula se zasniva na tome da putem serijske veze (UART 
 UART komunikacija se vrši između mikrokontrolera i Wi-Fi modula, na način da se TX linija na mikrokontroleru povezuje sa RX linijom Wi-Fi modula i obratno. Tipična brzina prenosa iznosi 115 200 bps, zato je potrebno uskladiti istu brzinu i na strani mikrokontrolera i modula. Mikrokonroler šalje AT komande modulu putem UART komunikacije, zatim modul nakon što primi komandu, izvršava određenu akciju i može da pošalje povratnu informaciju putem UART komunikacije. 
 
 Na slici je prikazan način povezivanja mikrokontrolera i USB UART modula:
+
 ![usbbb](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/79966e0d-3021-43b6-8b09-84e7cc8d9cb7)
 
 
