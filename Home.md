@@ -8,8 +8,8 @@ Dobro došli na Wiki stranicu projekta. Na ovoj stranici možete pronaći svu po
 
 ## Članovi tima
 
-* Neira Ćehić
-* Andriana Radonić
 * Luka Vidić
+* Andriana Radonić
+* Neira Ćehić
 
 ### Mikrokontrolerski sistemi / Računarska elektronika 2023/24
