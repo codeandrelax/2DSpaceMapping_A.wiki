@@ -98,6 +98,6 @@ Na slici je prikazan način povezivanja mikrokontrolera i USB UART modula:
 
 ![wifi](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/339da221-b516-4cbd-b86a-adc051ad4924)
 
-
+## Ultrazvučni senzor HC-SR04
 
 
