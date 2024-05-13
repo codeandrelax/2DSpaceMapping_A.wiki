@@ -100,4 +100,18 @@ Na slici je prikazan način povezivanja mikrokontrolera i USB UART modula:
 
 ## Ultrazvučni senzor HC-SR04
 
+Ultrazvučni senzor HC-SR04 koristi sonar za određivanje udaljenosti do objekta kao što to rade šišmiši ili delfini. HC-SR04 nudi izvrsnu beskontaktnu detekciju raspona sa visokom preciznošću i stabilnim očitavanjem u pakiranju jednostavnom za upotrebu. Od 2 cm do 400 cm domet. Na njegov rad ne utiču sunčeva svjetlost ili tamni materijal. Dolazi u kompletu sa modulom ultrazvučnog predajnika i prijemnika.
+Koristi DC napajanje od +5 V i ima efektivni ugao koji je manji od 15 stepeni.
+
+![image](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/83dae5e4-acba-4d29-9f01-d3358a01716a)
+
+![image](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/0adcf104-eb9f-4678-99d1-a4ea15468b1a)
+
+Specifikacije proizvoda i ograničenja su dati na slici ispod:
+![image](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/79f91be8-1441-4942-8c17-629bf063ae12)
+
+Na sljedećoj slici je prikazan  vremenski dijagram ultrazvučnog senzora HC-SR04. Za početak mjerenja, triger mora primiti impuls logičke jedinice u trajanju od najmanje 10us, što će dovesti do toga da senzor šalje 8 ciklusa ultrazvučnog praska na 40kHz i čeka reflektovani ultrazvučni prasak. Kada senzor detektuje ultarzvuk iz prijemnika, postaviće pin Echo na visok logički nivo (5V) i odgoditit za period (širinu) koji je proporcionalan udaljenosti.
+
+![image](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/46e5a797-c3da-4a40-934e-cbe7937d3937)
+
 
