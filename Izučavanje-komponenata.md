@@ -116,5 +116,6 @@ Na sljedećoj slici je prikazan  vremenski dijagram ultrazvučnog senzora HC-SR0
 
 Testiranje i način povezivanje senzora prikazan je na sljedećoj slici:
 
-![viber_image_2024-05-13_11-43-52-027](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/210a5de6-3742-4808-935c-dfb6e008d903)
+![viber_image_2024-05-13_11-43-52-027 (1)](https://github.com/codeandrelax/2DSpaceMapping_A/assets/127949851/4f14b24b-e260-4d4c-80bd-9c997e0c7426)
+
 
