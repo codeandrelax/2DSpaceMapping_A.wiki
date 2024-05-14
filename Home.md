@@ -12,3 +12,4 @@ Dobro došli na Wiki stranicu projekta! Na ovoj stranici možete pronaći svu po
 * Andriana Radonić
 * Neira Ćehić
 
+### Mikrokontrolerski sistemi / Računarska elektronika 2023/24
