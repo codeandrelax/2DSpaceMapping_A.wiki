@@ -1,4 +1,4 @@
-Dobro došli na Wiki stranicu projekta! Na ovoj stranici možete pronaći svu potrebnu dokumentaciju vezanu za projekat iz predmeta Računarska elektronika/Mikrokontrolerski sistemi, koji je radila grupa studenata sa smjerova Elektronika i Računarsko inženjerstvo.
+Dobro došli na Wiki stranicu projekta! Na ovoj stranici možete pronaći svu potrebnu dokumentaciju koja se odnosi na projekat iz predmeta Računarska elektronika/Mikrokontrolerski sistemi, koji je radila grupa studenata sa smjerova Elektronika i Računarsko inženjerstvo.
 
 ## Projekat - Autonomno vozilo
 
